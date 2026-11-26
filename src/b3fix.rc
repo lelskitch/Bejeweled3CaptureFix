@@ -1,0 +1,38 @@
+// version resource - shows in the dll's Details tab; install.ps1 uses ProductName to tell our dlls from anyone else's
+#include <winver.h>
+#include "version.h"
+
+#ifdef B3_D3D9
+#define B3_FILE "d3d9.dll"
+#define B3_DESC "Bejeweled 3 Capture Fix (d3d9 proxy)"
+#else
+#define B3_FILE "ddraw.dll"
+#define B3_DESC "Bejeweled 3 Capture Fix (ddraw proxy)"
+#endif
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION B3_VERSION_NUM
+ PRODUCTVERSION B3_VERSION_NUM
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_DLL
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "ProductName", "Bejeweled 3 Capture Fix"
+            VALUE "FileDescription", B3_DESC
+            VALUE "FileVersion", B3_VERSION
+            VALUE "ProductVersion", B3_VERSION
+            VALUE "OriginalFilename", B3_FILE
+            VALUE "LegalCopyright", "MIT License"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
