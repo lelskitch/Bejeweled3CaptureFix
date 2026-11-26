@@ -21,7 +21,7 @@ Stops Bejeweled 3 from locking up Windows when Discord or OBS captures it, by ru
 3. Start the game from Steam as usual. It now opens as a borderless window.
 4. Capture it with Discord or OBS like any other window.
 
-If you'd rather install it yourself, take the two .DLL files, and paste them next to your Bejeweled3.exe, inside your game install folder.
+If you'd rather install it yourself, take the two .DLL files and b3fix.ini, and paste them next to your Bejeweled3.exe, inside your game install folder.
 
 To undo it, double click **`uninstall.cmd`**, or delete said DLL files.
 
